@@ -1,0 +1,429 @@
+{
+  "version": "1.0.0",
+  "source": "generated",
+  "characters": [
+    {
+      "id": "naruto_uzumaki",
+      "encoding_note": "UTF-8 recommandé. Le contenu peut apparaître avec des caractères mal encodés dans certains affichages; la structure JSON reste valide.",
+
+      "character": "Naruto Uzumaki",
+      "fiche_identite_et_etymologie": {
+        "nom_complet_et_clan": {
+          "nom": "Naruto Uzumaki",
+          "clan": "Uzumaki"
+        },
+        "etymologie_exacte": {
+          "naruto": "« Naruto » (ナルト) est généralement analysé comme une lecture japonaise associée aux kanji/termes pouvant évoquer des motifs d’ondes tourbillonnantes ou de « turbulence ». Dans les traductions et explications courantes autour de l’univers Naruto, le nom est relié à l’idée de mouvement, de forme en spirale/instabilité, ce qui prépare thématiquement l’arc du protagoniste : un individu « en tourbillon » qui doit trouver sa direction. (Analyse basée sur l’usage symbolique du nom dans l’œuvre plutôt que sur une unique décomposition canonique universellement identifiée par l’ensemble des fans.)",
+          "uzumaki": "« Uzumaki » (うずまき / 渦巻き) signifie littéralement « tourbillon » / « s’enrouler en spirale ». Le composé évoque la rotation, la répétition spiralée et l’énergie qui s’accumule dans un mouvement circulaire. Le clan Uzumaki est historiquement rattaché à une maîtrise exceptionnelle de l’énergie et de la continuité de transmission (héritage, endurance, capacité à canaliser)."
+        },
+        "symbole_associe": {
+          "nom": "Le tourbillon (spirale) des Uzumaki",
+          "description": "Représentation symbolique de l’énergie concentrée et canalisée par une dynamique circulaire : une force qui n’évacue pas l’énergie au hasard, mais la structure et la fait converger. Dans la narration, ce motif devient un langage visuel : il reflète la ténacité, l’aptitude à survivre et à « retenir » l’essence de l’orage (chakra) pour le transformer en action utile.",
+          "histoire": "Le motif du tourbillon est présenté comme une signature culturelle des Uzumaki : un signe identitaire transmis, renforcé par la tradition du clan (rites, techniques de scellage, affinités et héritage spirituel). La spirale incarne une continuité : même quand tout s’effondre (destin, village, liens brisés), la forme de la force revient : elle tourne, persiste, et finit par s’orienter vers une nouvelle sortie."
+        },
+        "role_precis_dans_lequipe_7": {
+          "noyau_de_bougeur": "Rôle de protagoniste/axe moteur : Naruto est le moteur émotionnel et dynamique de l’équipe, celui qui transforme les défaites en élan et qui canalise le potentiel de progression du groupe.",
+          "rôle_strategique": "Dans les missions, il occupe souvent le rôle de force d’impact et de pression : il avance au contact, provoque des ouvertures et impose un tempo. Son style tire parti de la persévérance, de la résistance au stress et de la capacité à « relier » ses états de chakra à des solutions adaptées (par ex. clones, transformation du chakra, modes liés à l’énergie naturelle).",
+          "rôle_mentale": "Il sert aussi de levier de cohésion : par son obstination et sa volonté d’être reconnu, il fait émerger la coopération et la confiance entre les membres, notamment lorsque la logique froide ou la fatigue morale menace de séparer l’équipe."
+        }
+      },
+      "biographie_complete_evolution": {
+        "enfance_et_origines": {
+          "contexte": [
+            "Naruto naît dans un monde où l’équilibre entre villages est instable et où la peur peut devenir une politique.",
+            "Son identité de jinchūriki — lié à Kyûbi, le Renard à Neuf Queues — transforme son enfance en trajectoire sous surveillance : il subit rejet, stigmatisation et incompréhension.",
+            "Le poids du passé n’est pas seulement une contrainte physique : c’est une charge sociale. Naruto grandit avec une solitude imposée, mais développe en réponse un langage : l’humour, la provocation contrôlée et la quête d’attention positive (au prix parfois de l’impulsivité)."
+          ],
+          "impact_psychologique": [
+            "Peu de repères affectifs stables : il construit sa propre notion de valeur par l’action.",
+            "Refus du fatalisme : même quand le monde semble le condamner, il persiste à agir comme si un lien demeurait possible.",
+            "Progression par l’échec : chaque humiliation devient une donnée pour s’améliorer plutôt qu’une preuve d’inutilité."
+          ]
+        },
+        "evolution_durant_la_premiere_partie_de_naruto_genin": {
+          "periode": "Avant et pendant les examens et arcs majeurs de formation (organisation en genin, premières missions sous contrainte, apprentissage de l’équipe).",
+          "points_cles": [
+            "Développement du talent de base : la formation de clones devient progressivement plus efficace, tant sur le plan du nombre que sur le plan de la synchronicité et de l’usage tactique.",
+            "Premiers apprentissages encadrés : progression dans la discipline, l’écoute et l’analyse de combat (au début, il agit par instinct et émotion, puis il apprend à structurer son choix de technique).",
+            "Quête d’appartenance : son rapport au village évolue—de la provocation à une recherche active de reconnaissance par des actes concrets.",
+            "Maturité gagnée par les missions : lors de conflits, il comprend progressivement l’importance de protéger, pas seulement de prouver."
+          ],
+          "jalons": [
+            "Maîtrise croissante des techniques à base de clones et d’attaque directe.",
+            "Capacité à utiliser des techniques combinées de façon plus cohérente avec l’équipe.",
+            "Découverte de la détermination comme outil : il apprend que sa volonté peut devenir un facteur décisif, pas seulement un trait de caractère."
+          ]
+        },
+        "evolution_durant_naruto_shippuden": {
+          "progres": [
+            "Consolidation d’un style plus varié : l’utilisation du chakra s’affine (qualité, contrôle, précision).",
+            "Montée en puissance via entraînements intensifs : maîtrise progressive d’états et de techniques avancées.",
+            "Développement de la dimension spirituelle : l’héritage de Kyûbi devient moins un poids subi et davantage une ressource canalisée.",
+            "Progression morale : Naruto apprend à tenir une ligne éthique malgré la violence du monde ninja."
+          ],
+          "quete_personnelle": [
+            "Comprendre la douleur : au lieu de réduire ses ennemis à des étiquettes, il cherche les causes et les traces de souffrance.",
+            "Transformer la solitude : ses relations se construisent sur la notion de « volonté de lien », un thème central.",
+            "Accéder à des modes et formes supérieures : Naruto atteint des états où sa présence de chakra est amplifiée (notamment via des chemins liés aux énergies naturelles/à Kyûbi)."
+          ],
+          "jalons_majeurs": [
+            "Accès à un mode fondé sur l’énergie naturelle : Mode Ermite (amélioration de perception et amplification de capacités via fusion avec l’énergie naturelle).",
+            "Évolution liée à Kyûbi : augmentation de puissance, amélioration de l’endurance et redéfinition de la relation au démon intérieur.",
+            "Parcours vers la compréhension des « chemins » : maîtrise et exploitation d’états plus avancés issus du savoir du monde shinobi."
+          ]
+        },
+        "statut_final_dans_boruto": {
+          "accomplissement": [
+            "Naruto a atteint un statut d’autorité : il incarne la figure de Hokage et porte l’idéal de paix.",
+            "Sa trajectoire montre l’accomplissement d’un thème : la transformation de la stigmatisation en leadership, de la solitude en liens durables.",
+            "Dans Boruto, il agit comme gardien de la génération suivante : il guide sans effacer les choix de la nouvelle génération.",
+            "Son rapport à Kyûbi et aux pouvoirs hérités devient plus stable : l’énergie n’est plus seulement un danger potentiel, mais une composante de sa stabilité globale (tout en restant une part de son histoire)."
+          ],
+          "etat_de_vie": [
+            "Mentor et symbole de résilience : Naruto est un repère culturel et moral.",
+            "Capacité à intervenir en cas de crise à grande échelle, tout en essayant d’éviter de répéter les erreurs du passé."
+          ]
+        }
+      },
+      "techniques_autorisees_et_standards": {
+        "style_de_combat_principal": {
+          "dominant": "Ninjutsu + Taijutsu (complémentarité), avec une forte identité en clones (tactique de diversion/pression) et en transformation du chakra.",
+          "secondaire": "Genjutsu occasionnellement (selon techniques apprises via affinités/alliances), mais son cœur reste l’attaque et la manœuvre par chakra."
+        },
+        "liste_detaillee_techniques_autorisees": [
+          {
+            "nom": "Clone de Jutsu (Kage Bunshin no Jutsu)",
+            "effets": "Crée de multiples clones qui peuvent agir en parallèle. Les clones peuvent être explosifs en fonction des instructions : lorsqu’ils disparaissent, la mémoire/énergie accumulée peut être réintégrée au cerveau de Naruto (selon règles narratives de l’œuvre). Permet entraînement massif, harcèlement tactique, couverture et manœuvres."
+          },
+          {
+            "nom": "Transformation du Chakra (Henge / variantes contextuelles)",
+            "effets": "Manipulation de l’apparence pour tromper et adapter l’environnement. Sert d’outil de préparation tactique et de diversion."
+          },
+          {
+            "nom": "Substitution / Substitution tactique (Shunshin / Kawarimi selon séquences)",
+            "effets": "Échappe aux attaques en remplaçant la présence par un substitut. Vise surtout la survie immédiate et la rupture de l’assaut."
+          },
+          {
+            "nom": "Rasengan (boule de chakra en rotation)",
+            "effets": "Concentration rotative de chakra : l’impact augmente la violence de la collision. La technique inflige des dégâts par pression/dispersion et par précision de la forme."
+          },
+          {
+            "nom": "Variantes/raffinements du Rasengan",
+            "effets": "Extensions qui modifient la canalisation ou la forme de la pression : portée, stabilité et zone d’impact varient selon variante."
+          },
+          {
+            "nom": "Mode Ermite (Senjutsu)",
+            "effets": "Mélange du chakra naturel et du chakra personnel pour amplifier la puissance et améliorer la perception. Nécessite une synchronisation avec l’énergie naturelle : en cas d’échec, les effets se dégradent."
+          },
+          {
+            "nom": "États liés au chakra de Kyûbi (amplification/contrôle progressif)",
+            "effets": "Amplifie force, endurance et capacités d’adaptation. Peut fournir des formes d’attaque supplémentaires, mais augmente le risque d’instabilité si la régulation échoue."
+          },
+          {
+            "nom": "Pression à distance (variantes de projectiles chakra selon affinités)",
+            "effets": "Combat à distance pour ouvrir et contrôler l’espace avant l’engagement."
+          },
+          {
+            "nom": "Invocations (techniques selon contrats)",
+            "effets": "Appels d’alliés pour soutien, distraction, blocage ou dégâts. Consomme du chakra et dépend de la maîtrise de l’invocation."
+          }
+        ],
+        "nature_du_chakra_affinites_elementaires": {
+          "afinity_dominante": "Fûton (Vent) — souvent associé à des logiques de transformation et de pressurisation adaptées à son style.",
+          "autres_affinites_associees": [
+            "Affinités de transformation/augmentation (états particuliers, senjutsu, énergie de Kyûbi)."
+          ]
+        }
+      },
+      "techniques_interdites_kinjutsu_et_formes_speciales": {
+        "note": "Les « techniques interdites » ici sont traitées comme catégories d’états scellés/exceptionnels (pouvoirs liés à une source dangereuse ou à une transmission rare), et non comme une liste exhaustive de toutes les variantes fictives.",
+        "formes_interdites_ou_exceptionnelles": [
+          {
+            "nom": "Pouvoir scellé lié au jinchūriki (Kyûbi)",
+            "type": "Pouvoir scellé/exceptionnel",
+            "explication": "L’accès à certaines amplifications dépend d’un sceau et d’une interaction avec un esprit-force intérieur. La dangerosité vient de la frontière entre contrôle personnel et invasion du pouvoir scellé."
+          },
+          {
+            "nom": "Accès à des états supérieurs via conditions rares (artefacts/chemins)",
+            "type": "Pouvoirs rares",
+            "explication": "Certaines formes dépassent le cadre d’entraînement standard : elles exigent un contexte de transmission et/ou des conditions spécifiques."
+          }
+        ],
+        "consequences_physiques_ou_mentales": [
+          "Déséquilibre interne en cas d’erreur de régulation : fatigue extrême, perte partielle de contrôle, dommages potentiels.",
+          "Charge psychologique : combat contre la mémoire du rejet, nécessité de maîtriser la peur et la colère.",
+          "Pour les modes liés à l’énergie naturelle : surcharge sensorielle et instabilité si la synchronisation échoue."
+        ],
+        "formes_et_modes_speciaux": [
+          {
+            "nom": "Mode Ermite",
+            "effets": "Amplification et perception améliorée ; lecture plus fine du flux de chakra."
+          },
+          {
+            "nom": "Mode Chakra de Kyûbi",
+            "effets": "Amplification de puissance et d’endurance via l’énergie du Renard à Neuf Queues."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sasuke_uchiha",
+      "character": "Sasuke Uchiha",
+      "fiche_identite_et_etymologie": {
+        "nom_complet_et_clan": {
+          "nom": "Sasuke Uchiha",
+          "clan": "Uchiha"
+        },
+        "etymologie_exacte": {
+          "sasuke": "« Sasuke » (佐助) est généralement interprété par les lectures associées à l’idée d’aide/soutien (助) et à la valeur phonétique/identitaire du nom. Dans l’œuvre, le prénom devient une identité intime : Sasuke cherche la « solution » par le pouvoir, mais doit payer le prix de la solitude que ses choix provoquent.",
+          "uchiha": "« Uchiha » (内は / うちは) renvoie à l’idée de « l’intérieur » (uchi) associée à la notion de cercle/entourage. Le clan est traité comme une communauté organisée autour d’une intensité culturelle propre : discipline, intensité émotionnelle, et liens avec la transmission oculaire."
+        },
+        "symbole_associe": {
+          "nom": "L’éventail / monogramme des Uchiha",
+          "description": "Motif associé au clan : vision de puissance déployée selon la volonté, et surtout sceau identitaire immédiatement reconnaissable. Le symbole condense stratégie et rapport entre émotions et activation du chakra.",
+          "histoire": "Signature culturelle et marque de transmission. À mesure que Sasuke évolue, sa relation au symbole change : d’héritage déterminé vers contestation, puis reconfiguration de sa propre vérité."
+        },
+        "role_precis_dans_lequipe_7": {
+          "rôle_de_briqueteur_strategique": "Précision et anti-engorgement : Sasuke fournit l’exécution chirurgicale et l’optimisation du plan. Là où Naruto impose le tempo, Sasuke impose la trajectoire.",
+          "rôle_offensif": "Dégâts et neutralisation par ninjutsu et logiques oculaires, avec une dimension genjutsu/contrôle selon les étapes.",
+          "rôle_mental": "Miroir émotionnel : sa froideur apparente force l’équipe à nommer ses limites et ses regrets."
+        }
+      },
+      "biographie_complete_evolution": {
+        "enfance_et_origines": {
+          "contexte": [
+            "Naissance dans une lignée associée à une puissance oculaire exceptionnelle.",
+            "Pression identitaire : le clan comme attente de contrôle émotionnel, d’accomplissement et de discipline.",
+            "Rupture : disparition du cadre moral, trahison et effondrement des repères. Sasuke se fixe une vérité absolue et paie la solitude des choix."
+          ],
+          "impact_psychologique": [
+            "Besoin de pouvoir pour vaincre l’impuissance.",
+            "Tension compassion/vengeance : oscillations, mais la vengeance devient d’abord un moteur.",
+            "Isolement progressif : il apprend à survivre seul parce que le lien social semble instable."
+          ]
+        },
+        "evolution_durant_la_premiere_partie_de_naruto_genin": {
+          "periode": "Genin : premières confrontations et apprentissage de la lecture du champ de bataille.",
+          "points_cles": [
+            "Affinement de la vitesse et de la précision.",
+            "Approche orientée efficacité : choix de techniques qui maximisent le résultat.",
+            "Transformation de la perception grâce aux capacités oculaires.",
+            "Distance envers l’équipe : il agit d’abord dans le cadre de la mission, pas dans celui du groupe."
+          ],
+          "jalons": [
+            "Progression vers des techniques de niveau supérieur : dynamique du Chidori et variantes.",
+            "Montée en puissance basée sur l’optimisation du chakra.",
+            "Découverte du coût moral : comprendre que l’efficacité sans lien détruit ce que l’on cherche."
+          ]
+        },
+        "evolution_durant_naruto_shippuden": {
+          "progres": [
+            "Transformation de son arsenal : évolution oculaire et adaptation à des menaces plus complexes.",
+            "Changements dans sa relation à la vérité : de l’obtention d’un objectif à la remise en question de la finalité.",
+            "Affinement de la capacité à contrôler la vitesse, la trajectoire et l’impact."
+          ],
+          "quete_personnelle": [
+            "Chercher la « réalité » derrière les promesses des autres.",
+            "Tester l’idée de sacrifice : croire qu’une vérité peut justifier la destruction.",
+            "Apprendre la limite de la vengeance : la paix ne se déduit pas d’un acte violent, elle se reconstruit."
+          ],
+          "jalons_majeurs": [
+            "Réalisation d’un basculement oculaire : progression vers une vision plus absolue (évolution oculaire).",
+            "Accès à des formes/manifestations liées à la perception extrême et au contrôle.",
+            "Confrontation directe aux conséquences de ses choix."
+          ]
+        },
+        "statut_final_dans_boruto": {
+          "accomplissement": [
+            "Sasuke devient un repère dans l’ombre : il guide par l’expérience et l’exigence.",
+            "Son parcours s’achève sur la réconciliation : choix de protéger plutôt que de dominer.",
+            "Il incarne un aboutissement paradoxal : la puissance extrême au service d’un idéal de stabilité."
+          ],
+          "etat_de_vie": [
+            "Réduction de la violence gratuite : recentrage sur la mission de protéger.",
+            "Présence plus calme : apprendre à vivre avec ses décisions et à transmettre."
+          ]
+        }
+      },
+      "techniques_autorisees_et_standards": {
+        "style_de_combat_principal": {
+          "dominant": "Ninjutsu + Taijutsu orientés précision, appuyés par l’arsenal oculaire (lecture et ciblage).",
+          "secondaire": "Genjutsu et contrôles contextuels via capacités oculaires."
+        },
+        "liste_detaillee_techniques_autorisees": [
+          {
+            "nom": "Chidori (千鳥)",
+            "effets": "Attribut de vitesse/impact : concentration électrique en pointe. Dégâts par perforation et choc au contact, avec une logique de trajectoire."
+          },
+          {
+            "nom": "Chidori améliorés/variantes",
+            "effets": "Renforcement de portée, stabilité ou capacité à enchaîner avec d’autres actions selon variante."
+          },
+          {
+            "nom": "Instruments de déplacement (substitution/teleportation selon séquences narrées)",
+            "effets": "Échapper, repositionner et contrôler l’angle d’approche."
+          },
+          {
+            "nom": "Technique axée sur l’œil (vision tactique/lecture de flux)",
+            "effets": "Permet d’anticiper, de corriger l’erreur et de viser avec une précision extrême."
+          }
+        ],
+        "nature_du_chakra_affinites_elementaires": {
+          "afinity_dominante": "Raiton (Foudre)",
+          "autres_affinites_associees": [
+            "Affinités associées aux évolutions oculaires et aux manifestations de chakra.",
+            "Capacité d’adaptation à plusieurs transformations selon stade."
+          ]
+        }
+      },
+      "techniques_interdites_kinjutsu_et_formes_speciales": {
+        "note": "Ici, les « kinjutsu » sont traités comme catégories de techniques interdites/exceptionnelles liées à l’œil et à des pouvoirs de manipulation au niveau supérieur.",
+        "formes_interdites_ou_exceptionnelles": [
+          {
+            "nom": "Pouvoirs oculaires à portée exceptionnelle (catégories d’aptitudes)",
+            "type": "Pouvoirs rares/à coût",
+            "explication": "Certaines capacités dépassent l’usage standard : elles exigent un niveau extrême de conditionnement et entraînent un coût (fatigue, pression mentale, risques d’instabilité)."
+          }
+        ],
+        "consequences_physiques_ou_mentales": [
+          "Coûts oculaires : fatigue, altération de la vision, usure liée à l’usage intensif.",
+          "Charge émotionnelle : la puissance accentue la solitude et augmente les dilemmes moraux.",
+          "Risques de dérive : perdre l’équilibre entre vérité personnelle et conséquences sur autrui."
+        ],
+        "formes_et_modes_speciaux": [
+          {
+            "nom": "Manifestation oculaire avancée (catégorie)",
+            "effets": "Renforce les défenses et l’offensive, et élève les capacités de perception/contrôle dans des arènes à risque."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sakura_haruno",
+      "character": "Sakura Haruno",
+      "fiche_identite_et_etymologie": {
+        "nom_complet_et_clan": {
+          "nom": "Sakura Haruno",
+          "clan": "Haruno"
+        },
+        "etymologie_exacte": {
+          "sakura": "« Sakura » (サクラ / 桜) signifie « fleur de cerisier ». Le terme évoque la beauté éphémère, la renaissance saisonnière et la fragilité qui peut devenir force symbolique.",
+          "haruno": "« Haruno » (春野) est couramment lu comme « champ de printemps » : haru (printemps) + no (champ/terrain). Cela renvoie à une image de renouveau et d’espace de croissance."
+        },
+        "symbole_associe": {
+          "nom": "L’emblème de Sakura (fleur de cerisier / printemps)",
+          "description": "Symbole de guérison et de renaissance : la fleur de cerisier incarne le soin, la protection de la vie et la capacité de réparer après la rupture.",
+          "histoire": "Sakura s’associe à l’idée de reconstruction : de l’apprentissage initial au devenir d’une praticienne complète. Le « printemps » devient le motif de la progression personnelle : elle se relève et refait le chemin par la discipline."
+        },
+        "role_precis_dans_lequipe_7": {
+          "rôle_de_soin_et_de_reparation": "Rôle de stabilisation : Sakura est l’ancre qui maintient l’équipe en vie, en réduisant l’erreur et en soignant les conséquences.",
+          "rôle_de_combat": "Force de close-range et contribution offensive par son apprentissage médical → combat pragmatique : elle attaque pour donner une chance au soin.",
+          "rôle_de_progression": "Pilier de maturité : Sakura fait évoluer l’équipe par l’endurance morale et la progression technique, surtout quand la logique émotionnelle menace de casser le collectif."
+        }
+      },
+      "biographie_complete_evolution": {
+        "enfance_et_origines": {
+          "contexte": [
+            "Sakura grandit avec des attentes et un regard social qui juge vite.",
+            "Son passé est un poids émotionnel : doute de ses capacités, désir de prouver, puis transformation du désir en discipline.",
+            "Le cœur de son enfance est une leçon : la guérison n’est pas seulement médicale, elle est aussi psychologique."
+          ],
+          "impact_psychologique": [
+            "Construction progressive de la confiance par la pratique.",
+            "Apprentissage de l’empathie : voir les autres comme des personnes, pas comme des objectifs.",
+            "Volonté de protéger : elle convertit la peur en effort."
+          ]
+        },
+        "evolution_durant_la_premiere_partie_de_naruto_genin": {
+          "periode": "Genin : formation initiale de l’équipe, reconnaissance de son rôle et développement de ses bases.",
+          "points_cles": [
+            "Apprentissage du ninjutsu et de la discipline physique.",
+            "Découverte du rôle médical comme voie d’impact.",
+            "Transformation de la perception de l’équipe : elle passe d’une logique centrée sur l’estime à une logique centrée sur le soin et l’action."
+          ],
+          "jalons": [
+            "Renforcement du taijutsu pragmatique.",
+            "Approche scientifique du combat et du corps.",
+            "Capacité à agir sous pression : plus elle doute, plus elle entraîne."
+          ]
+        },
+        "evolution_durant_naruto_shippuden": {
+          "progres": [
+            "Montée en compétence médicale et contrôle du chakra.",
+            "Passage à un niveau où le soin devient une arme stratégique.",
+            "Renforcement du taijutsu et de la capacité à encaisser/neutraliser."
+          ],
+          "quete_personnelle": [
+            "Quitter la superficialité : prouver par les actes.",
+            "Apprendre la rigueur : comprendre la douleur et la traiter avec précision.",
+            "Construire une autonomie morale : être utile sans se perdre dans l’approbation."
+          ],
+          "jalons_majeurs": [
+            "Transformation médicale complète (techniques de soins avancées).",
+            "Maîtrise de l’utilisation fine du chakra et de la stabilité en combat.",
+            "Intégration d’une logique de protection durable."
+          ]
+        },
+        "statut_final_dans_boruto": {
+          "accomplissement": [
+            "Devenir une figure médicale/stratégique : son savoir soigne et stabilise la vie du monde ninja.",
+            "Réussite personnelle : elle atteint un niveau où ses efforts se traduisent en protection réelle.",
+            "Son destin s’achève sur la continuité : transmettre sa maîtrise et protéger les nouvelles générations."
+          ],
+          "etat_de_vie": [
+            "Rôle de référence : calme, rigueur et efficacité.",
+            "Présence de soin comme valeur sociale."
+          ]
+        }
+      },
+      "techniques_autorisees_et_standards": {
+        "style_de_combat_principal": {
+          "dominant": "Taijutsu + Ninjutsu médical : précision corporelle et guérison comme soutien actif.",
+          "secondaire": "Techniques de chakra orientées contrôle/soin, avec appuis offensifs au corps-à-corps."
+        },
+        "liste_detaillee_techniques_autorisees": [
+          {
+            "nom": "Jutsus médicaux (catégorie)",
+            "effets": "Réparation des tissus et restauration via canalisation du chakra médical. Stabilise et réduit les blessures."
+          },
+          {
+            "nom": "Byakugō (Sceau de la Chaire/ressource médicale)",
+            "effets": "Accumulation/activation d’un stock de chakra médical pour permettre des soins soutenus et des interventions rapides."
+          },
+          {
+            "nom": "Contrôle fin du chakra (techniques médicales avancées)",
+            "effets": "Optimise la précision des gestes et la réaction face aux blessures et aux états de dommages."
+          }
+        ],
+        "nature_du_chakra_affinites_elementaires": {
+          "afinity_dominante": "Souvent traité comme non-biais élémentaire dans le cadre médical ; chakra médical prime sur l’élément.",
+          "autres_affinites_associees": [
+            "Affinités élémentaires modulées selon apprentissage, mais priorité à l’efficacité de soin."
+          ]
+        }
+      },
+      "techniques_interdites_kinjutsu_et_formes_speciales": {
+        "note": "Sakura n’est pas associée à des « kinjutsu » emblématiques de type scellé/oculaire. Les formes exceptionnelles ici sont donc surtout des états de soin très avancés, et des techniques médicales à haut niveau de contrainte.",
+        "formes_interdites_ou_exceptionnelles": [
+          {
+            "nom": "Techniques médicales à haute contrainte (catégorie)",
+            "type": "Exceptionnel (coût corporel/mental)",
+            "explication": "Plus le soin est extrême, plus le coût est élevé : surcharge du corps, fatigue de la perception médicale, risques en cas d’erreur de dosage de chakra."
+          }
+        ],
+        "consequences_physiques_ou_mentales": [
+          "Fatigue corporelle liée à l’effort de canalisation.",
+          "Charge mentale : difficulté à rester stable quand la guérison échoue.",
+          "Risque de dommages si la réserve de chakra médical s’épuise en plein combat."
+        ],
+        "formes_et_modes_speciaux": [
+          {
+            "nom": "Activation Byakugō",
+            "effets": "Ressource médicale améliorée pour soins continus et interventions rapides."
+          }
+        ]
+      }
+    }
+  ]
+}
+
