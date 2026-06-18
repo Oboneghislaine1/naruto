@@ -13,6 +13,8 @@ cd "d:/react projet/next-translate"
 npm install
 ```
 
+Note: ce commit sert à déclencher un redeploy sur Vercel (non destructif).
+
 Développement :
 
 ```bash
